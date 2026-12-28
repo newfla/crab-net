@@ -6,7 +6,6 @@ authors = ["Flavio Bizzarri <fl.bizzarri@gmail.com>"]
 license = "Apache-2.0"
 description = "<TCP|UDP> + TLS packets generator"
 readme = "README.md"
-homepage = "https://github.com/newfla/crab-net"
 repository = "https://github.com/newfla/crab-net"
 keywords = ["cli", "udp", "tcp", "tls", "traffic"]
 categories = ["command-line-utilities"]
