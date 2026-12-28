@@ -6,7 +6,6 @@ authors = ["Flavio Bizzarri <fl.bizzarri@gmail.com>"]
 license = "Apache-2.0"
 description = "<TCP|UDP> + TLS packets generator"
 readme = "README.md"
-homepage = "https://github.com/newfla/crab-net"
 repository = "https://github.com/newfla/crab-net"
 keywords = ["cli", "udp", "tcp", "tls", "traffic"]
 categories = ["command-line-utilities"]
@@ -24,7 +23,7 @@ openssl = { version = "0.10.64", features = ["vendored"] }
 tokio-native-tls = "0.3.1"
 kanal = "0.1.0-pre8"
 derive-new = "0.7.0"
-mimalloc = { version = "0.1.43", default-features = false }
+mimalloc = { version = "3.7.3", default-features = false }
 
 [profile.release]
 lto = true
